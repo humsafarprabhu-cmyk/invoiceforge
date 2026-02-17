@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --font-geist: 'Geist', system-ui, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.1) transparent;
+}
+
+body {
+  font-family: var(--font-geist);
+  background: #020617;
+  color: #fff;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.7);
+}
+
+select option {
+  background: #0f172a;
+}
